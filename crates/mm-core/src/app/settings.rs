@@ -58,6 +58,7 @@ pub fn defaults() -> Map<String, Value> {
         "lastSeenVersion": null,
         "downloadProxy": "",
         "resourceCompilerPath": null,
+        "winter": null,
     });
     let mut all = Map::new();
     for part in [first, second] {
